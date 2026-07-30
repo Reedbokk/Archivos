@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSO Grips — Puños Personalizados para Motos y Bicicletas</title>
+  <meta name="description" content="Puños personalizados de alta gama para motos y bicicletas. Diseño a medida, materiales premium y fabricación artesanal. Pedí tu presupuesto por WhatsApp.">
+  <meta name="keywords" content="puños moto, puños bicicleta, grips personalizados, puños enduro, puños BMX, puños MTB">
+  <meta property="og:title" content="PULSO Grips — Puños Personalizados">
+  <meta property="og:description" content="Diseño totalmente personalizado. Materiales premium. Fabricación artesanal.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="img/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ LOADER ============ -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-grip">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo" aria-label="PULSO Grips - Inicio">
+        <img src="img/logo.png" alt="PULSO Grips">
+      </a>
+
+      <nav class="header__nav" id="headerNav" aria-label="Navegación principal">
+        <a href="#inicio" class="header__link active-link">Inicio</a>
+        <a href="#productos" class="header__link">Productos</a>
+        <a href="#personalizacion" class="header__link">Personalización</a>
+        <a href="#galeria" class="header__link">Galería</a>
+        <a href="#contacto" class="header__link">Contacto</a>
+      </nav>
+
+      <a href="#personalizacion" class="btn btn--accent btn--small header__cta">Personalizar</a>
+
+      <button class="header__toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__texture" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content" data-anim="fade-right">
+          <span class="eyebrow">Hecho a mano · Diseño a medida</span>
+          <h1 class="hero__title">
+            Puños que se <span class="text-accent">agarran</span> a tu forma de andar
+          </h1>
+          <p class="hero__subtitle">
+            Diseñamos y fabricamos puños personalizados para motos y bicicletas.
+            Elegís el grosor, la textura, el color y el detalle — nosotros
+            le damos forma con nuestras manos.
+          </p>
+          <div class="hero__actions">
+            <a href="#personalizacion" class="btn btn--accent">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              Personalizar Ahora
+            </a>
+            <a href="#productos" class="btn btn--ghost">
+              Ver Productos
+              <i class="fa-solid fa-arrow-down"></i>
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <strong>+5.000</strong>
+              <span>pares fabricados</span>
+            </div>
+            <div class="hero__stat">
+              <strong>100%</strong>
+              <span>a medida</span>
+            </div>
+            <div class="hero__stat">
+              <strong>15</strong>
+              <span>texturas de grip</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-anim="zoom">
+          <div class="hero__ring" aria-hidden="true"></div>
+          <img src="img/hero.png" alt="Puño personalizado PULSO Grips" class="hero__img">
+        </div>
+      </div>
+
+      <a href="#productos" class="hero__scroll" aria-label="Bajar a productos">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ PRODUCTOS ============ -->
+    <section class="products" id="productos">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <span class="eyebrow">Catálogo</span>
+          <h2 class="section__title">Cada disciplina, su propio agarre</h2>
+          <p class="section__desc">
+            Seis líneas de base para arrancar tu diseño. Tocá una card para
+            verla en grande — todas se personalizan por completo en color,
+            textura y grabado.
+          </p>
+        </div>
+
+        <div class="products__grid" id="productsGrid">
+          <article class="product-card"
+            data-anim="fade-up" data-delay="0"
+            data-img="img/ad.jpg"
+            data-title="Puño Deportivo"
+            data-tag="Calle"
+            data-desc="Agarre firme y perfil bajo para conducción ágil en asfalto. Ideal para uso urbano diario, con una textura media que prioriza el confort en trayectos largos.">
+            <div class="product-card__img-wrap">
+              <img src="img/ad.jpeg" alt="Puño Deportivo" loading="lazy">
+              <span class="product-card__tag">Calle</span>
+              <span class="product-card__zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </div>
+            <div class="product-card__body">
+              <h3>Puño Deportivo</h3>
+              <p>Agarre firme y perfil bajo para conducción ágil en asfalto.</p>
+              <a href="#personalizacion" class="product-card__btn" data-no-modal>
+                Personalizar <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card"
+            data-anim="fade-up" data-delay="1"
+            data-img="img/as.jpg"
+            data-title="Puño Enduro"
+            data-tag="Enduro"
+            data-desc="Textura profunda antideslizante pensada para terrenos exigentes. Compuesto reforzado que mantiene el agarre incluso con barro, agua o guantes gruesos.">
+            <div class="product-card__img-wrap">
+              <img src="img/as.jpeg" alt="Puño Enduro" loading="lazy">
+              <span class="product-card__tag">Enduro</span>
+              <span class="product-card__zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </div>
+            <div class="product-card__body">
+              <h3>Puño Enduro</h3>
+              <p>Textura profunda antideslizante pensada para terrenos exigentes.</p>
+              <a href="#personalizacion" class="product-card__btn" data-no-modal>
+                Personalizar <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card"
+            data-anim="fade-up" data-delay="2"
+            data-img="img/asd.jpeg"
+            data-title="Puño BMX"
+            data-tag="BMX"
+            data-desc="Compacto y liviano, con tope reforzado para trucos y saltos. Diámetro reducido pensado para un control preciso del manubrio en cada maniobra.">
+            <div class="product-card__img-wrap">
+              <img src="img/asd.jpeg" alt="Puño BMX" loading="lazy">
+              <span class="product-card__tag">BMX</span>
+              <span class="product-card__zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </div>
+            <div class="product-card__body">
+              <h3>Puño BMX</h3>
+              <p>Compacto y liviano, con tope reforzado para trucos y saltos.</p>
+              <a href="#personalizacion" class="product-card__btn" data-no-modal>
+                Personalizar <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card"
+            data-anim="fade-up" data-delay="0"
+            data-img="img/producto4.jpg"
+            data-title="Puño MTB"
+            data-tag="MTB"
+            data-desc="Amortiguación extra y grip hexagonal para largas jornadas de ruta. Reduce la vibración transmitida a la mano en descensos técnicos.">
+            <div class="product-card__img-wrap">
+              <img src="img/producto4.jpg" alt="Puño MTB" loading="lazy">
+              <span class="product-card__tag">MTB</span>
+              <span class="product-card__zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </div>
+            <div class="product-card__body">
+              <h3>Puño MTB</h3>
+              <p>Amortiguación extra y grip hexagonal para largas jornadas de ruta.</p>
+              <a href="#personalizacion" class="product-card__btn" data-no-modal>
+                Personalizar <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card"
+            data-anim="fade-up" data-delay="1"
+            data-img="img/producto5.jpg"
+            data-title="Puño Vintage"
+            data-tag="Vintage"
+            data-desc="Textura lisa y acabado clásico inspirado en las motos de época. Perfecto para restauraciones y proyectos café racer.">
+            <div class="product-card__img-wrap">
+              <img src="img/producto5.jpg" alt="Puño Vintage" loading="lazy">
+              <span class="product-card__tag">Vintage</span>
+              <span class="product-card__zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </div>
+            <div class="product-card__body">
+              <h3>Puño Vintage</h3>
+              <p>Textura lisa y acabado clásico inspirado en las motos de época.</p>
+              <a href="#personalizacion" class="product-card__btn" data-no-modal>
+                Personalizar <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card"
+            data-anim="fade-up" data-delay="2"
+            data-img="img/producto6.jpg"
+            data-title="Puño Racing"
+            data-tag="Racing"
+            data-desc="Diseño competitivo de máxima transmisión de gas y control. Compuesto de baja fricción interna para un giro de puño más rápido.">
+            <div class="product-card__img-wrap">
+              <img src="img/producto6.jpg" alt="Puño Racing" loading="lazy">
+              <span class="product-card__tag">Racing</span>
+              <span class="product-card__zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+            </div>
+            <div class="product-card__body">
+              <h3>Puño Racing</h3>
+              <p>Diseño competitivo de máxima transmisión de gas y control.</p>
+              <a href="#personalizacion" class="product-card__btn" data-no-modal>
+                Personalizar <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARRUSEL / GALERÍA ============ -->
+    <section class="gallery" id="galeria">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <span class="eyebrow">Galería</span>
+          <h2 class="section__title">Trabajos terminados</h2>
+        </div>
+      </div>
+
+      <div class="carousel" data-anim="zoom">
+        <div class="carousel__track" id="carouselTrack">
+          <div class="carousel__slide">
+            <img src="img/galeria1.jpg" alt="Puño personalizado terminado 1" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="img/galeria2.jpg" alt="Puño personalizado terminado 2" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="img/galeria3.jpg" alt="Puño personalizado terminado 3" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="img/galeria4.jpg" alt="Puño personalizado terminado 4" loading="lazy">
+          </div>
+          <div class="carousel__slide">
+            <img src="img/galeria5.jpg" alt="Puño personalizado terminado 5" loading="lazy">
+          </div>
+        </div>
+
+        <button class="carousel__arrow carousel__arrow--prev" id="carouselPrev" aria-label="Imagen anterior">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="carousel__arrow carousel__arrow--next" id="carouselNext" aria-label="Imagen siguiente">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="carousel__dots" id="carouselDots"></div>
+      </div>
+    </section>
+
+    <!-- ============ POR QUÉ ELEGIRNOS ============ -->
+    <section class="why">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <span class="eyebrow">Por qué elegirnos</span>
+          <h2 class="section__title">Cada detalle, pensado a mano</h2>
+        </div>
+
+        <div class="why__grid">
+          <div class="why-card" data-anim="fade-up" data-delay="0">
+            <div class="why-card__icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>Diseño totalmente personalizado</h3>
+            <p>Color, textura, grosor y grabado definidos por vos, pieza por pieza.</p>
+          </div>
+          <div class="why-card" data-anim="fade-up" data-delay="1">
+            <div class="why-card__icon"><i class="fa-solid fa-flask"></i></div>
+            <h3>Materiales premium</h3>
+            <p>Compuestos de goma técnica y poliuretano de alta resistencia.</p>
+          </div>
+          <div class="why-card" data-anim="fade-up" data-delay="2">
+            <div class="why-card__icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Alta durabilidad</h3>
+            <p>Resisten sol, lluvia y uso intensivo sin perder agarre ni forma.</p>
+          </div>
+          <div class="why-card" data-anim="fade-up" data-delay="3">
+            <div class="why-card__icon"><i class="fa-solid fa-hands"></i></div>
+            <h3>Fabricación artesanal</h3>
+            <p>Cada par se moldea y termina a mano en nuestro taller.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO FUNCIONA ============ -->
+    <section class="process">
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <span class="eyebrow">Proceso</span>
+          <h2 class="section__title">Cómo funciona</h2>
+        </div>
+
+        <div class="process__steps">
+          <div class="process__step" data-anim="fade-up" data-delay="0">
+            <div class="process__number">01</div>
+            <div class="process__icon"><i class="fa-solid fa-motorcycle"></i></div>
+            <h3>Elegís el tipo de puño</h3>
+            <p>Moto o bicicleta, según tu disciplina.</p>
+          </div>
+
+          <div class="process__connector" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="process__step" data-anim="fade-up" data-delay="1">
+            <div class="process__number">02</div>
+            <div class="process__icon"><i class="fa-solid fa-palette"></i></div>
+            <h3>Elegís colores</h3>
+            <p>Principal, secundario y terciario, a tu gusto.</p>
+          </div>
+
+          <div class="process__connector" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="process__step" data-anim="fade-up" data-delay="2">
+            <div class="process__number">03</div>
+            <div class="process__icon"><i class="fa-solid fa-shapes"></i></div>
+            <h3>Elegís el diseño</h3>
+            <p>Textura, grosor, longitud, logo, nombre o número.</p>
+          </div>
+
+          <div class="process__connector" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="process__step" data-anim="fade-up" data-delay="3">
+            <div class="process__number">04</div>
+            <div class="process__icon"><i class="fa-solid fa-industry"></i></div>
+            <h3>Lo fabricamos</h3>
+            <p>Moldeado y terminado artesanal en nuestro taller.</p>
+          </div>
+
+          <div class="process__connector" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="process__step" data-anim="fade-up" data-delay="4">
+            <div class="process__number">05</div>
+            <div class="process__icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3>Lo enviamos</h3>
+            <p>A todo el país, con seguimiento de envío.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PERSONALIZACIÓN (FORMULARIO) ============ -->
+    <section class="customize" id="personalizacion">
+      <div class="customize__texture" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section__head" data-anim="fade-up">
+          <span class="eyebrow">Personalización</span>
+          <h2 class="section__title">Armá tu puño ideal</h2>
+          <p class="section__desc">
+            Completá el formulario y lo enviamos directo a nuestro WhatsApp
+            para armar tu presupuesto.
+          </p>
+        </div>
+
+        <form class="form" id="customForm" data-anim="fade-up">
+
+          <!-- Datos personales -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-user"></i> Datos de contacto</legend>
+            <div class="form__grid">
+              <div class="form__field">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+              </div>
+              <div class="form__field">
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required>
+              </div>
+              <div class="form__field">
+                <label for="ciudad">Ciudad</label>
+                <input type="text" id="ciudad" name="ciudad" placeholder="Ciudad">
+              </div>
+              <div class="form__field">
+                <label for="provincia">Provincia</label>
+                <input type="text" id="provincia" name="provincia" placeholder="Provincia">
+              </div>
+              <div class="form__field">
+                <label for="pais">País</label>
+                <input type="text" id="pais" name="pais" placeholder="País">
+              </div>
+              <div class="form__field">
+                <label for="whatsapp">WhatsApp</label>
+                <input type="tel" id="whatsapp" name="whatsapp" placeholder="+54 9 ..." required>
+              </div>
+              <div class="form__field form__field--full">
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" placeholder="tucorreo@mail.com">
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Vehículo -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-motorcycle"></i> Seleccionar vehículo</legend>
+            <div class="form__radio-group">
+              <label class="radio-pill">
+                <input type="radio" name="vehiculo" value="Moto" checked>
+                <span><i class="fa-solid fa-motorcycle"></i> Moto</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="vehiculo" value="Bicicleta">
+                <span><i class="fa-solid fa-bicycle"></i> Bicicleta</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Tipo de uso -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-road"></i> Tipo de uso</legend>
+            <div class="form__field">
+              <select id="uso" name="uso">
+                <option value="Enduro">Enduro</option>
+                <option value="Motocross">Motocross</option>
+                <option value="Cross">Cross</option>
+                <option value="Calle">Calle</option>
+                <option value="MTB">MTB</option>
+                <option value="BMX">BMX</option>
+                <option value="Ruta">Ruta</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <!-- Grosor y longitud -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-ruler"></i> Grosor y longitud</legend>
+            <div class="form__grid form__grid--2">
+              <div class="form__field">
+                <label for="grosor">Grosor</label>
+                <select id="grosor" name="grosor">
+                  <option value="Delgado">Delgado</option>
+                  <option value="Medio">Medio</option>
+                  <option value="Grueso">Grueso</option>
+                  <option value="Extra grueso">Extra grueso</option>
+                </select>
+              </div>
+              <div class="form__field">
+                <label for="longitud">Longitud</label>
+                <select id="longitud" name="longitud">
+                  <option value="Corta">Corta</option>
+                  <option value="Media">Media</option>
+                  <option value="Larga">Larga</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Colores -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-palette"></i> Colores</legend>
+            <div class="form__grid form__grid--3">
+              <div class="form__field form__field--color">
+                <label for="colorPrincipal">Color principal</label>
+                <input type="color" id="colorPrincipal" name="colorPrincipal" value="#111111">
+              </div>
+              <div class="form__field form__field--color">
+                <label for="colorSecundario">Color secundario</label>
+                <input type="color" id="colorSecundario" name="colorSecundario" value="#e63946">
+              </div>
+              <div class="form__field form__field--color">
+                <label for="colorTerciario">Color terciario</label>
+                <input type="color" id="colorTerciario" name="colorTerciario" value="#ffffff">
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Textura -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-braille"></i> Tipo de textura</legend>
+            <div class="form__field">
+              <select id="textura" name="textura">
+                <option value="Lisa">Lisa</option>
+                <option value="Diamante">Diamante</option>
+                <option value="Hexagonal">Hexagonal</option>
+                <option value="Mixta">Mixta</option>
+                <option value="Personalizada">Personalizada</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <!-- Extras: logo -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-stamp"></i> ¿Desea agregar un logotipo?</legend>
+            <div class="form__radio-group">
+              <label class="radio-pill">
+                <input type="radio" name="logotipo" value="Sí">
+                <span>Sí</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="logotipo" value="No" checked>
+                <span>No</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Extras: nombre -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-font"></i> ¿Desea agregar nombre?</legend>
+            <div class="form__radio-group">
+              <label class="radio-pill">
+                <input type="radio" name="agregarNombre" value="Sí" data-toggle="campoNombreWrap">
+                <span>Sí</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="agregarNombre" value="No" data-toggle="campoNombreWrap" checked>
+                <span>No</span>
+              </label>
+            </div>
+            <div class="form__field form__conditional" id="campoNombreWrap" hidden>
+              <label for="campoNombre">Nombre a grabar</label>
+              <input type="text" id="campoNombre" name="campoNombre" placeholder="Ej: Fede">
+            </div>
+          </fieldset>
+
+          <!-- Extras: número -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-hashtag"></i> ¿Desea agregar número?</legend>
+            <div class="form__radio-group">
+              <label class="radio-pill">
+                <input type="radio" name="agregarNumero" value="Sí" data-toggle="campoNumeroWrap">
+                <span>Sí</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="agregarNumero" value="No" data-toggle="campoNumeroWrap" checked>
+                <span>No</span>
+              </label>
+            </div>
+            <div class="form__field form__conditional" id="campoNumeroWrap" hidden>
+              <label for="campoNumero">Número a grabar</label>
+              <input type="text" id="campoNumero" name="campoNumero" placeholder="Ej: 27">
+            </div>
+          </fieldset>
+
+          <!-- Extras: imagen -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-image"></i> ¿Desea agregar alguna imagen?</legend>
+            <div class="form__radio-group">
+              <label class="radio-pill">
+                <input type="radio" name="agregarImagen" value="Sí">
+                <span>Sí</span>
+              </label>
+              <label class="radio-pill">
+                <input type="radio" name="agregarImagen" value="No" checked>
+                <span>No</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Descripción -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-pen"></i> Descripción del diseño</legend>
+            <div class="form__field">
+              <textarea id="descripcion" name="descripcion" rows="5" placeholder="Contanos cómo te imaginás tu puño personalizado..."></textarea>
+            </div>
+          </fieldset>
+
+          <!-- Observaciones -->
+          <fieldset class="form__fieldset">
+            <legend><i class="fa-solid fa-comment-dots"></i> Observaciones</legend>
+            <div class="form__field">
+              <textarea id="observaciones" name="observaciones" rows="3" placeholder="Algo más que quieras contarnos"></textarea>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn--accent btn--large form__submit">
+            <i class="fa-brands fa-whatsapp"></i>
+            Solicitar Presupuesto
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ CONTACTO / FOOTER ============ -->
+  <footer class="footer" id="contacto">
+    <div class="footer__texture" aria-hidden="true"></div>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="img/logo.png" alt="PULSO Grips" class="footer__logo">
+        <p>
+          Fabricamos puños personalizados para motos y bicicletas, pensados
+          para acompañar tu forma de andar. Diseño, materiales y trabajo
+          artesanal en cada par.
+        </p>
+        <div class="footer__socials">
+          <a href="https://wa.me/5490000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#personalizacion">Personalización</a>
+        <a href="#galeria">Galería</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/5490000000000" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +54 9 000 000-0000</a>
+        <a href="mailto:hola@pulsogrips.com"><i class="fa-solid fa-envelope"></i> hola@pulsogrips.com</a>
+        <span><i class="fa-solid fa-location-dot"></i> Taller propio — Argentina</span>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> PULSO Grips. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOTANTE ============ -->
+  <a href="#" id="whatsappFloat" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+    <span class="whatsapp-float__tooltip">¿Necesitas ayuda?</span>
+    <span class="whatsapp-float__pulse"></span>
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ============ MODAL FLOTANTE DE PRODUCTO ============ -->
+  <div class="product-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="product-modal__backdrop" id="modalBackdrop"></div>
+    <div class="product-modal__card" role="document">
+      <button class="product-modal__close" id="modalClose" aria-label="Cerrar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="product-modal__media">
+        <span class="product-modal__tag" id="modalTag">Tag</span>
+        <img src="" alt="" id="modalImg">
+      </div>
+
+      <div class="product-modal__body">
+        <h3 id="modalTitle">Título</h3>
+        <p id="modalDesc">Descripción</p>
+        <a href="#personalizacion" class="btn btn--accent" id="modalCta">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          Personalizar este puño
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
